@@ -1,0 +1,36 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "nivel/cluster",
+	"version": "1.0.0",
+	"title": "Clúster (Nivel)",
+	"category": "widgets",
+	"icon": "screenoptions",
+	"description": "Muestra un grupo de entradas relacionadas (por categoría, etiqueta, selección manual o páginas hijas) en cuadrícula o lista.",
+	"keywords": [ "cluster", "clúster", "entradas", "relacionadas", "grid" ],
+	"textdomain": "nivel",
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": { "margin": true, "padding": true }
+	},
+	"attributes": {
+		"title":          { "type": "string",  "default": "" },
+		"titleLevel":     { "type": "string",  "default": "h2" },
+		"source":         { "type": "string",  "default": "category" },
+		"categories":     { "type": "array",   "default": [], "items": { "type": "integer" } },
+		"tags":           { "type": "array",   "default": [], "items": { "type": "integer" } },
+		"posts":          { "type": "array",   "default": [], "items": { "type": "integer" } },
+		"number":         { "type": "integer", "default": 6 },
+		"columns":        { "type": "integer", "default": 3 },
+		"orderby":        { "type": "string",  "default": "date" },
+		"order":          { "type": "string",  "default": "DESC" },
+		"showExcerpt":    { "type": "boolean", "default": true },
+		"showImage":      { "type": "boolean", "default": true },
+		"excludeCurrent": { "type": "boolean", "default": true },
+		"layout":         { "type": "string",  "default": "grid" }
+	},
+	"editorScript": "file:./index.js",
+	"style": "nivel-cards",
+	"render": "file:./render.php"
+}

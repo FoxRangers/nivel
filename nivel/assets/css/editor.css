@@ -1,0 +1,47 @@
+/* ==========================================================
+   Nivel · Estilos dentro del editor de bloques
+   Para que lo que escribes se vea igual que en la web.
+   ========================================================== */
+
+body {
+	font-family: var(--nivel-font, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif);
+	font-size: var(--nivel-text-size, 17px);
+	line-height: 1.65;
+	color: var(--nivel-text, #2b2420);
+}
+
+h1, h2, h3, h4, h5, h6 {
+	font-family: var(--nivel-font-head, inherit);
+	line-height: 1.25;
+	color: var(--nivel-text, #2b2420);
+}
+
+.editor-post-title__input,
+.wp-block-post-title {
+	font-family: var(--nivel-font-head, inherit);
+	font-size: 2.2rem;
+	font-weight: 800;
+}
+
+a { color: var(--nivel-primary, #b5481a); }
+
+.wp-block { max-width: var(--nivel-editor-width, 1200px); }
+.wp-block[data-align="wide"] { max-width: var(--nivel-editor-width, 1200px); }
+.wp-block[data-align="full"] { max-width: none; }
+
+/* El clúster puede ocupar el ancho del contenido sin desbordar. */
+.wp-block[data-type="nivel/cluster"],
+.wp-block[data-type="nivel/cluster"][data-align="wide"] { max-width: var(--nivel-editor-width, 1200px); }
+
+img { max-width: 100%; height: auto; }
+
+blockquote,
+.wp-block-quote {
+	padding: 1rem 1.25rem;
+	border-left: 4px solid var(--nivel-primary, #b5481a);
+	background: var(--nivel-soft, #faf1eb);
+}
+
+.wp-block-button__link { background: var(--nivel-primary, #b5481a); color: #fff; }
+
+.wp-block-table th { background: var(--nivel-soft, #faf1eb); }

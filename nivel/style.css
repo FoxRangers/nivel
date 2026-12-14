@@ -1,0 +1,16 @@
+/*
+Theme Name: Nivel
+Theme URI: https://example.com/nivel
+Author: Hecho a medida
+Description: Theme ligero y rápido para blogs educativos y de nicho (ingeniería, topografía). Incluye bloque Clúster compatible con el editor de bloques actual, entradas relacionadas, migas de pan, schema SEO y espacios para anuncios.
+Version: 1.1.0
+Requires at least: 6.3
+Tested up to: 6.8
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: nivel
+Tags: blog, education, one-column, two-columns, right-sidebar, custom-colors, custom-logo, custom-menu, featured-images, block-styles, translation-ready
+*/
+
+/* Los estilos principales están en assets/css/main.css */
